@@ -1,0 +1,31 @@
+{
+  "name": "nexus-core-discord-bot",
+  "version": "1.0.0",
+  "description": "Production-ready Discord bot with modular architecture — automated messaging, XP system, Twitch alerts, reaction roles, and rich embeds.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "lint": "eslint src/**/*.js"
+  },
+  "keywords": ["discord", "bot", "nodejs", "mongoose"],
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "mongoose": "^8.9.5",
+    "dotenv": "^16.4.7",
+    "axios": "^1.7.9",
+    "winston": "^3.17.0",
+    "winston-daily-rotate-file": "^5.0.0",
+    "node-cron": "^3.0.3",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9",
+    "eslint": "^9.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
